@@ -1,0 +1,28 @@
+.container{
+    align-content:center;
+    border-radius:4px;
+    padding:4px;
+    border-color:orange;
+}
+
+.operator{
+    color:red
+}
+
+.number{
+    color:rgb(41, 11, 207)
+}
+
+.calculator{
+    align-content: center;
+    border-radius: 4px;
+    padding: 4px;
+    border-color: orange;
+}
+
+.button{
+    background-color:aliceblue;
+}
+
+
+
